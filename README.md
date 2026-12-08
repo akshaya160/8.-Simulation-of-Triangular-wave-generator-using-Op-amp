@@ -1,11 +1,15 @@
 # 8.-Simulation-of-Triangular-wave-generator-using-Op-amp
+
 **Aim:**
+
 To Simulate Triangular-wave-generator using Op-amp
 
 **SOFTWARE REQUIRED:**
+
  LT-Spice	
 
 **PROCEDURE:**
+
 •	Double click on LT-Spice icon.
 •	New schematic window open.
 •	Pick and paste the required component from the library and draw the circuit diagram .
