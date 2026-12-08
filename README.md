@@ -17,8 +17,10 @@ To Simulate Triangular-wave-generator using Op-amp
 
   **CIRCUIT DIAGRAM**
 
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-08 at 8 53 29 AM" src="https://github.com/user-attachments/assets/0ef35d70-e4b6-4e9c-b224-925ecd621fd5" />
 
   **Output waveform**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-08 at 8 53 41 AM" src="https://github.com/user-attachments/assets/b5cefd19-c501-4c08-9c22-92fecf27aca9" />
 
 
 
